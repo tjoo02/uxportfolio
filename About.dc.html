@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
+  body{background:#f5f3ea;color:#15242b;font-family:'Inter',sans-serif}
+  ::selection{background:#cdeadb;color:#0f3d2a}
+  a{color:inherit;text-decoration:none}
+</style>
+</helmet>
+
+<div style="background:#f5f3ea;min-height:100vh;overflow-x:hidden">
+
+  <header style="max-width:1280px;margin:0 auto;padding:0 48px">
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:24px 0 18px">
+      <a href="Portfolio.dc.html#top" style="display:flex;align-items:center;gap:13px">
+        <span style="width:16px;height:16px;border-radius:50%;background:#178a5c"></span>
+        <span style="font-family:'Instrument Serif',serif;font-size:26px;letter-spacing:.01em;color:#15242b">Terrie Joo</span>
+      </a>
+      <div style="display:flex;align-items:center;gap:28px">
+        <a href="Portfolio.dc.html#contact" style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:#15242b;position:relative;padding-bottom:4px;--u:0;transition:color .2s ease" style-hover="color:#178a5c;--u:1" style-after="content:'';position:absolute;left:0;bottom:0;width:100%;height:1.5px;background:#178a5c;transform:scaleX(var(--u,0));transform-origin:left center;transition:transform .28s cubic-bezier(.2,.7,.2,1)">CONTACT</a>
+        <a href="Resume.dc.html" target="_blank" style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:#15242b;position:relative;padding-bottom:4px;--u:0;transition:color .2s ease" style-hover="color:#178a5c;--u:1" style-after="content:'';position:absolute;left:0;bottom:0;width:100%;height:1.5px;background:#178a5c;transform:scaleX(var(--u,0));transform-origin:left center;transition:transform .28s cubic-bezier(.2,.7,.2,1)">RESUME</a>
+      </div>
+    </div>
+    <div style="border-top:1px solid rgba(21,36,43,.12)"></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:15px 0 0">
+      <div style="display:flex;gap:32px">
+        <a href="Portfolio.dc.html#work" style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:#15242b;position:relative;padding-bottom:4px;--u:0;transition:color .2s ease" style-hover="color:#178a5c;--u:1" style-after="content:'';position:absolute;left:0;bottom:0;width:100%;height:1.5px;background:#178a5c;transform:scaleX(var(--u,0));transform-origin:left center;transition:transform .28s cubic-bezier(.2,.7,.2,1)">WORK</a>
+        <a href="Fun.dc.html" style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:#15242b;position:relative;padding-bottom:4px;--u:0;transition:color .2s ease" style-hover="color:#178a5c;--u:1" style-after="content:'';position:absolute;left:0;bottom:0;width:100%;height:1.5px;background:#178a5c;transform:scaleX(var(--u,0));transform-origin:left center;transition:transform .28s cubic-bezier(.2,.7,.2,1)">FUN</a>
+        <a href="About.dc.html" style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:#178a5c;border-bottom:1px solid #178a5c;padding-bottom:3px">ABOUT</a>
+      </div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;color:#4c5b64">[ 01 // ABOUT ]</div>
+    </div>
+  </header>
+
+  <section style="max-width:1180px;margin:0 auto;padding:90px 48px 60px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.22em;color:#5f9d7c;margin-bottom:34px">[ MORE ABOUT ME ]</div>
+    <div style="display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:start">
+      <div>
+        <h1 style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:clamp(40px,5vw,66px);line-height:1.0;letter-spacing:-.01em;color:#15242b;max-width:16ch">Structure is a form of empathy.</h1>
+        <p style="font-family:'Inter',sans-serif;font-size:17.5px;line-height:1.6;color:#4c5b64;margin-top:30px;max-width:48ch">I spend my time where brand and engineering meet — defining the variables, layouts, and component specs that let large teams move fast without losing coherence.</p>
+        <p style="font-family:'Inter',sans-serif;font-size:17.5px;line-height:1.6;color:#4c5b64;margin-top:18px;max-width:48ch">Most recently I led the design-system rebuild for a national civic platform, collapsing eleven inconsistent products into one accountable language.</p>
+        <p style="font-family:'Inter',sans-serif;font-size:17.5px;line-height:1.6;color:#4c5b64;margin-top:18px;max-width:48ch">Before that I worked across fintech and enterprise SaaS — always on the seam between what a product promises and what its interface actually delivers.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:30px 28px;border-top:1px solid rgba(21,36,43,.1);padding-top:30px">
+        <div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;color:#7faa90;margin-bottom:10px">APPROACH:</div>
+          <div style="font-family:'Inter',sans-serif;font-size:15px;line-height:1.5;color:#15242b">Systems-first, ship in layers, measure twice</div>
+        </div>
+        <div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;color:#7faa90;margin-bottom:10px">TOOLKIT:</div>
+          <div style="font-family:'Inter',sans-serif;font-size:15px;line-height:1.5;color:#15242b">Figma · Tokens Studio · React · Storybook</div>
+        </div>
+        <div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;color:#7faa90;margin-bottom:10px">INDUSTRIES:</div>
+          <div style="font-family:'Inter',sans-serif;font-size:15px;line-height:1.5;color:#15242b">Civic tech · Fintech · Enterprise SaaS</div>
+        </div>
+        <div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;color:#7faa90;margin-bottom:10px">EXPERIENCE:</div>
+          <div style="font-family:'Inter',sans-serif;font-size:15px;line-height:1.5;color:#15242b">9 years · 4 systems shipped</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer style="max-width:1280px;margin:0 auto;padding:30px 48px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;color:#9aa39c">TERRIE JOO © 2026</span>
+    <a href="Portfolio.dc.html#top" style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;color:#9aa39c;border-bottom:1px solid transparent;padding-bottom:2px;transition:color .15s,border-color .15s" style-hover="color:#178a5c;border-bottom-color:#178a5c">← BACK TO PORTFOLIO</a>
+  </footer>
+
+</div>
+</x-dc>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fun — Terrie Joo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .fun-hero {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 90px 48px 40px;
+    }
+
+    .fun-h1 {
+      font-family: 'Instrument Serif', serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: clamp(44px, 6vw, 82px);
+      line-height: .96;
+      letter-spacing: -.015em;
+      color: #15242b;
+      max-width: 16ch;
+    }
+
+    .fun-sub {
+      font-family: 'Inter', sans-serif;
+      font-size: clamp(18px, 2vw, 22px);
+      line-height: 1.45;
+      color: #4c5b64;
+      max-width: 600px;
+      margin-top: 28px;
+    }
+
+    .fun-grid-section {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 24px 48px 70px;
+    }
+
+    .fun-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 26px;
+    }
+
+    .fun-card {
+      border: 1px solid rgba(21,36,43,.12);
+      border-radius: 15px;
+      overflow: hidden;
+      background: #fff;
+      transition: transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s ease;
+    }
+
+    .fun-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 40px 80px -40px rgba(124,92,196,.5);
+    }
+
+    .fun-card-thumb {
+      height: 200px;
+    }
+
+    .fun-card-body {
+      padding: 24px 26px 28px;
+    }
+
+    .fun-card-meta {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      letter-spacing: .18em;
+      color: #5f9d7c;
+      margin-bottom: 10px;
+    }
+
+    .fun-card-title {
+      font-family: 'Instrument Serif', serif;
+      font-style: italic;
+      font-size: 26px;
+      line-height: 1.06;
+      color: #15242b;
+    }
+
+    .fun-card-desc {
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      line-height: 1.55;
+      color: #4c5b64;
+      margin-top: 10px;
+    }
+
+    .nav-page-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      letter-spacing: .16em;
+      color: #4c5b64;
+    }
+  </style>
+</head>
+<body>
+<div style="background:#f5f3ea;min-height:100vh;overflow-x:hidden">
+
+  <header class="site-header">
+    <div class="nav-tier1">
+      <a href="index.html" class="logo-link">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="#178a5c" aria-hidden="true">
+            <path d="M12 0c.7 6.1 5.9 11.3 12 12-6.1.7-11.3 5.9-12 12-.7-6.1-5.9-11.3-12-12C6.1 11.3 11.3 6.1 12 0z"/>
+          </svg>
+        </span>
+        <span class="logo-name">Terrie Joo</span>
+      </a>
+      <nav class="nav-util">
+        <a href="index.html#contact" class="nav-link">CONTACT</a>
+        <a href="resume.html" target="_blank" class="nav-link">RESUME</a>
+      </nav>
+    </div>
+    <div class="nav-divider"></div>
+    <div class="nav-tier2">
+      <nav class="nav-section-links">
+        <a href="index.html#work" class="nav-link">WORK</a>
+        <a href="fun.html" class="nav-link active">FUN</a>
+        <a href="about.html" class="nav-link">ABOUT</a>
+      </nav>
+      <span class="nav-page-label">[ 02 // FUN ]</span>
+    </div>
+  </header>
+
+  <section class="fun-hero">
+    <div class="eyebrow" style="margin-bottom:34px">[ SIDE QUESTS // OFF THE CLOCK ]</div>
+    <h1 class="fun-h1">The stuff I make when no one's specced it.</h1>
+    <p class="fun-sub">Experiments, generative sketches, and tiny tools — where I keep my hands warm and my taste honest.</p>
+  </section>
+
+  <section class="fun-grid-section">
+    <div class="fun-grid">
+
+      <div class="fun-card">
+        <div class="fun-card-thumb" style="background:linear-gradient(125deg,#cfe0f6,#e7d7ef 50%,#f7dccf)"></div>
+        <div class="fun-card-body">
+          <div class="fun-card-meta">GENERATIVE · 2025</div>
+          <div class="fun-card-title">Grid Garden</div>
+          <p class="fun-card-desc">A daily generative poster system that grows new layouts from a single seed value.</p>
+        </div>
+      </div>
+
+      <div class="fun-card">
+        <div class="fun-card-thumb" style="background:linear-gradient(125deg,#d6efdd,#cfe0f6 55%,#e7d7ef)"></div>
+        <div class="fun-card-body">
+          <div class="fun-card-meta">TOOL · 2024</div>
+          <div class="fun-card-title">Tokens Diff</div>
+          <p class="fun-card-desc">A tiny utility that visualizes what changed between two design-token releases.</p>
+        </div>
+      </div>
+
+      <div class="fun-card">
+        <div class="fun-card-thumb" style="background:linear-gradient(125deg,#f7dccf,#e7d7ef 50%,#cfe0f6)"></div>
+        <div class="fun-card-body">
+          <div class="fun-card-meta">TYPE · 2024</div>
+          <div class="fun-card-title">Civic Mono</div>
+          <p class="fun-card-desc">A monospace lettering study built for dense public-sector data tables.</p>
+        </div>
+      </div>
+
+      <div class="fun-card">
+        <div class="fun-card-thumb" style="background:linear-gradient(125deg,#e7d7ef,#d6efdd 55%,#f7dccf)"></div>
+        <div class="fun-card-body">
+          <div class="fun-card-meta">PHYSICAL · 2023</div>
+          <div class="fun-card-title">Risograph Run</div>
+          <p class="fun-card-desc">A small print series translating UI states into two-color riso prints.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <span class="footer-text">TERRIE JOO © 2026</span>
+    <a href="index.html" class="footer-back">← BACK TO PORTFOLIO</a>
+  </footer>
+
+</div>
+</body>
+</html>

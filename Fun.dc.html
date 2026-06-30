@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
+  body{background:#f5f3ea;color:#15242b;font-family:'Inter',sans-serif}
+  ::selection{background:#cdeadb;color:#0f3d2a}
+  a{color:inherit;text-decoration:none}
+</style>
+</helmet>
+
+<div style="background:#f5f3ea;min-height:100vh;overflow-x:hidden">
+
+  <header style="max-width:1280px;margin:0 auto;padding:0 48px">
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:24px 0 18px">
+      <a href="Portfolio.dc.html#top" style="display:flex;align-items:center;gap:13px">
+        <span style="width:16px;height:16px;border-radius:50%;background:#178a5c"></span>
+        <span style="font-family:'Instrument Serif',serif;font-size:26px;letter-spacing:.01em;color:#15242b">Terrie Joo</span>
+      </a>
+      <div style="display:flex;align-items:center;gap:28px">
+        <a href="Portfolio.dc.html#contact" style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:#15242b;position:relative;padding-bottom:4px;--u:0;transition:color .2s ease" style-hover="color:#178a5c;--u:1" style-after="content:'';position:absolute;left:0;bottom:0;width:100%;height:1.5px;background:#178a5c;transform:scaleX(var(--u,0));transform-origin:left center;transition:transform .28s cubic-bezier(.2,.7,.2,1)">CONTACT</a>
+        <a href="Resume.dc.html" target="_blank" style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:#15242b;position:relative;padding-bottom:4px;--u:0;transition:color .2s ease" style-hover="color:#178a5c;--u:1" style-after="content:'';position:absolute;left:0;bottom:0;width:100%;height:1.5px;background:#178a5c;transform:scaleX(var(--u,0));transform-origin:left center;transition:transform .28s cubic-bezier(.2,.7,.2,1)">RESUME</a>
+      </div>
+    </div>
+    <div style="border-top:1px solid rgba(21,36,43,.12)"></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:15px 0 0">
+      <div style="display:flex;gap:32px">
+        <a href="Portfolio.dc.html#work" style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:#15242b;position:relative;padding-bottom:4px;--u:0;transition:color .2s ease" style-hover="color:#178a5c;--u:1" style-after="content:'';position:absolute;left:0;bottom:0;width:100%;height:1.5px;background:#178a5c;transform:scaleX(var(--u,0));transform-origin:left center;transition:transform .28s cubic-bezier(.2,.7,.2,1)">WORK</a>
+        <a href="Fun.dc.html" style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:#178a5c;border-bottom:1px solid #178a5c;padding-bottom:3px">FUN</a>
+        <a href="About.dc.html" style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:#15242b;position:relative;padding-bottom:4px;--u:0;transition:color .2s ease" style-hover="color:#178a5c;--u:1" style-after="content:'';position:absolute;left:0;bottom:0;width:100%;height:1.5px;background:#178a5c;transform:scaleX(var(--u,0));transform-origin:left center;transition:transform .28s cubic-bezier(.2,.7,.2,1)">ABOUT</a>
+      </div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;color:#4c5b64">[ 02 // FUN ]</div>
+    </div>
+  </header>
+
+  <section style="max-width:1180px;margin:0 auto;padding:90px 48px 40px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.22em;color:#5f9d7c;margin-bottom:34px">[ SIDE QUESTS // OFF THE CLOCK ]</div>
+    <h1 style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:clamp(44px,6vw,82px);line-height:.96;letter-spacing:-.015em;color:#15242b;max-width:16ch">The stuff I make when no one's specced it.</h1>
+    <p style="font-family:'Inter',sans-serif;font-size:clamp(18px,2vw,22px);line-height:1.45;color:#4c5b64;max-width:600px;margin-top:28px">Experiments, generative sketches, and tiny tools — where I keep my hands warm and my taste honest.</p>
+  </section>
+
+  <section style="max-width:1180px;margin:0 auto;padding:24px 48px 70px">
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:26px">
+
+      <div style="border:1px solid rgba(21,36,43,.12);border-radius:15px;overflow:hidden;background:#fff;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease" style-hover="transform:translateY(-6px);box-shadow:0 40px 80px -40px rgba(124,92,196,.5)">
+        <div style="height:200px;background:linear-gradient(125deg,#cfe0f6,#e7d7ef 50%,#f7dccf)"></div>
+        <div style="padding:24px 26px 28px">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.18em;color:#5f9d7c;margin-bottom:10px">GENERATIVE · 2025</div>
+          <div style="font-family:'Instrument Serif',serif;font-style:italic;font-size:26px;line-height:1.06;color:#15242b">Grid Garden</div>
+          <p style="font-family:'Inter',sans-serif;font-size:15px;line-height:1.55;color:#4c5b64;margin-top:10px">A daily generative poster system that grows new layouts from a single seed value.</p>
+        </div>
+      </div>
+
+      <div style="border:1px solid rgba(21,36,43,.12);border-radius:15px;overflow:hidden;background:#fff;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease" style-hover="transform:translateY(-6px);box-shadow:0 40px 80px -40px rgba(124,92,196,.5)">
+        <div style="height:200px;background:linear-gradient(125deg,#d6efdd,#cfe0f6 55%,#e7d7ef)"></div>
+        <div style="padding:24px 26px 28px">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.18em;color:#5f9d7c;margin-bottom:10px">TOOL · 2024</div>
+          <div style="font-family:'Instrument Serif',serif;font-style:italic;font-size:26px;line-height:1.06;color:#15242b">Tokens Diff</div>
+          <p style="font-family:'Inter',sans-serif;font-size:15px;line-height:1.55;color:#4c5b64;margin-top:10px">A tiny utility that visualizes what changed between two design-token releases.</p>
+        </div>
+      </div>
+
+      <div style="border:1px solid rgba(21,36,43,.12);border-radius:15px;overflow:hidden;background:#fff;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease" style-hover="transform:translateY(-6px);box-shadow:0 40px 80px -40px rgba(124,92,196,.5)">
+        <div style="height:200px;background:linear-gradient(125deg,#f7dccf,#e7d7ef 50%,#cfe0f6)"></div>
+        <div style="padding:24px 26px 28px">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.18em;color:#5f9d7c;margin-bottom:10px">TYPE · 2024</div>
+          <div style="font-family:'Instrument Serif',serif;font-style:italic;font-size:26px;line-height:1.06;color:#15242b">Civic Mono</div>
+          <p style="font-family:'Inter',sans-serif;font-size:15px;line-height:1.55;color:#4c5b64;margin-top:10px">A monospace lettering study built for dense public-sector data tables.</p>
+        </div>
+      </div>
+
+      <div style="border:1px solid rgba(21,36,43,.12);border-radius:15px;overflow:hidden;background:#fff;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease" style-hover="transform:translateY(-6px);box-shadow:0 40px 80px -40px rgba(124,92,196,.5)">
+        <div style="height:200px;background:linear-gradient(125deg,#e7d7ef,#d6efdd 55%,#f7dccf)"></div>
+        <div style="padding:24px 26px 28px">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.18em;color:#5f9d7c;margin-bottom:10px">PHYSICAL · 2023</div>
+          <div style="font-family:'Instrument Serif',serif;font-style:italic;font-size:26px;line-height:1.06;color:#15242b">Risograph Run</div>
+          <p style="font-family:'Inter',sans-serif;font-size:15px;line-height:1.55;color:#4c5b64;margin-top:10px">A small print series translating UI states into two-color riso prints.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer style="max-width:1280px;margin:0 auto;padding:30px 48px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;color:#9aa39c">TERRIE JOO © 2026</span>
+    <a href="Portfolio.dc.html#top" style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;color:#9aa39c;border-bottom:1px solid transparent;padding-bottom:2px;transition:color .15s,border-color .15s" style-hover="color:#178a5c;border-bottom-color:#178a5c">← BACK TO PORTFOLIO</a>
+  </footer>
+
+</div>
+</x-dc>
+</body>
+</html>

@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Civic Grants Platform — Terrie Joo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* HERO */
+    .case-hero {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 60px 48px 64px;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      letter-spacing: .14em;
+      color: #5f9d7c;
+      margin-bottom: 40px;
+      transition: color .15s;
+    }
+    .back-link:hover { color: #178a5c; }
+    .back-link .arrow { color: #178a5c; }
+
+    .case-eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      letter-spacing: .22em;
+      color: #5f9d7c;
+      margin-bottom: 26px;
+    }
+
+    .case-h1 {
+      font-family: 'Instrument Serif', serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: clamp(46px, 6.6vw, 88px);
+      line-height: .95;
+      letter-spacing: -.015em;
+      color: #15242b;
+      max-width: 17ch;
+    }
+
+    .case-intro {
+      font-family: 'Inter', sans-serif;
+      font-size: clamp(18px, 2vw, 22px);
+      line-height: 1.5;
+      color: #4c5b64;
+      max-width: 620px;
+      margin-top: 30px;
+    }
+
+    /* meta row */
+    .meta-row {
+      margin-top: 54px;
+      border-top: 1px solid rgba(21,36,43,.1);
+      padding-top: 28px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      max-width: 920px;
+    }
+
+    /* hero image */
+    .hero-img-section {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 48px 96px;
+    }
+
+    .hero-img-frame {
+      background: #fff;
+      border: 1px solid rgba(21,36,43,.12);
+      border-radius: 16px;
+      box-shadow: 0 40px 90px -42px rgba(124,92,196,.42);
+      overflow: hidden;
+    }
+
+    .hero-chrome {
+      height: 40px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 0 16px;
+      background: #f3f1ea;
+      border-bottom: 1px solid rgba(21,36,43,.07);
+    }
+
+    .hero-chrome-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+    }
+
+    .hero-chrome-url {
+      margin-left: 10px;
+      flex: 1;
+      max-width: 320px;
+      height: 22px;
+      border-radius: 6px;
+      background: #fff;
+      border: 1px solid rgba(21,36,43,.08);
+      display: flex;
+      align-items: center;
+      padding: 0 12px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: #9aa39c;
+    }
+
+    .hero-chrome-tag {
+      margin-left: auto;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      letter-spacing: .12em;
+      color: #9aa3b0;
+    }
+
+    .hero-img-caption {
+      text-align: center;
+      margin-top: 20px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      letter-spacing: .14em;
+      color: #9aa39c;
+    }
+
+    /* challenge */
+    .challenge-section {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 48px 100px;
+    }
+
+    .two-col-text {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    .section-h2 {
+      font-family: 'Instrument Serif', serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: clamp(34px, 4vw, 52px);
+      line-height: 1.02;
+      letter-spacing: -.01em;
+      color: #15242b;
+      max-width: 15ch;
+    }
+
+    .body-p {
+      font-family: 'Inter', sans-serif;
+      font-size: 17.5px;
+      line-height: 1.6;
+      color: #4c5b64;
+      max-width: 48ch;
+    }
+    .body-p + .body-p { margin-top: 18px; }
+
+    /* approach band */
+    .approach-band {
+      background: #efece1;
+      border-top: 1px solid rgba(21,36,43,.08);
+      border-bottom: 1px solid rgba(21,36,43,.08);
+    }
+
+    .approach-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 96px 48px;
+    }
+
+    .approach-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 48px;
+    }
+
+    .approach-card {
+      border-top: 1px solid rgba(21,36,43,.16);
+      padding-top: 24px;
+    }
+
+    .approach-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      letter-spacing: .1em;
+      color: #178a5c;
+      margin-bottom: 18px;
+    }
+
+    .approach-h3 {
+      font-family: 'Instrument Serif', serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 28px;
+      line-height: 1.05;
+      color: #15242b;
+      margin-bottom: 14px;
+    }
+
+    .approach-p {
+      font-family: 'Inter', sans-serif;
+      font-size: 15.5px;
+      line-height: 1.55;
+      color: #4c5b64;
+    }
+
+    /* screens */
+    .screens-section {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 100px 48px;
+    }
+
+    .screens-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+    }
+
+    .screen-frame {
+      background: #fff;
+      border: 1px solid rgba(21,36,43,.12);
+      border-radius: 14px;
+      box-shadow: 0 30px 60px -38px rgba(124,92,196,.36);
+      overflow: hidden;
+    }
+
+    .screen-chrome {
+      height: 34px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 0 14px;
+      background: #f3f1ea;
+      border-bottom: 1px solid rgba(21,36,43,.06);
+    }
+
+    .screen-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+    }
+
+    .screen-placeholder {
+      height: 300px;
+      background: repeating-linear-gradient(135deg, #ece8da 0 13px, #f4f1e7 13px 26px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .screen-placeholder-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      letter-spacing: .1em;
+      color: #9aa39c;
+      background: #f4f1e7;
+      padding: 8px 14px;
+      border-radius: 6px;
+      border: 1px solid rgba(21,36,43,.08);
+    }
+
+    .screen-caption {
+      margin-top: 16px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      letter-spacing: .14em;
+      color: #9aa39c;
+    }
+
+    /* quote */
+    .quote-band {
+      background: #15242b;
+    }
+
+    .quote-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 104px 48px;
+      text-align: center;
+    }
+
+    .quote-eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      letter-spacing: .22em;
+      color: #6fcf9c;
+      margin-bottom: 30px;
+    }
+
+    .quote-text {
+      font-family: 'Instrument Serif', serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: clamp(28px, 3.6vw, 46px);
+      line-height: 1.18;
+      letter-spacing: -.01em;
+      color: #f6f4ec;
+      max-width: 20ch;
+      margin: 0 auto;
+    }
+
+    .quote-attr {
+      margin-top: 32px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      letter-spacing: .14em;
+      color: #a9b6ac;
+    }
+
+    /* outcome */
+    .outcome-section {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 100px 48px;
+    }
+
+    .outcome-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px;
+    }
+
+    .outcome-card {
+      border-top: 1px solid rgba(21,36,43,.14);
+      padding-top: 26px;
+    }
+
+    .outcome-stat {
+      font-family: 'Instrument Serif', serif;
+      font-style: italic;
+      font-size: clamp(52px, 6vw, 76px);
+      line-height: .9;
+      color: #178a5c;
+    }
+
+    .outcome-desc {
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+      color: #4c5b64;
+      margin-top: 18px;
+      max-width: 24ch;
+    }
+
+    /* next */
+    .next-band {
+      background: #efece1;
+      border-top: 1px solid rgba(21,36,43,.08);
+    }
+
+    .next-link {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 56px 48px;
+      transition: color .15s;
+    }
+    .next-link:hover { color: #178a5c; }
+
+    .next-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      letter-spacing: .18em;
+      color: #7faa90;
+      margin-bottom: 12px;
+    }
+
+    .next-title {
+      font-family: 'Instrument Serif', serif;
+      font-style: italic;
+      font-size: clamp(30px, 4vw, 48px);
+      line-height: 1;
+      color: #15242b;
+    }
+
+    .next-arrow {
+      font-family: 'Instrument Serif', serif;
+      font-style: italic;
+      font-size: clamp(34px, 5vw, 60px);
+      color: #178a5c;
+    }
+  </style>
+</head>
+<body>
+<div id="top" style="background:#f5f3ea;min-height:100vh;overflow-x:hidden">
+
+  <!-- NAV -->
+  <header class="site-header">
+    <div class="nav-tier1">
+      <a href="index.html" class="logo-link">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="#178a5c" aria-hidden="true">
+            <path d="M12 0c.7 6.1 5.9 11.3 12 12-6.1.7-11.3 5.9-12 12-.7-6.1-5.9-11.3-12-12C6.1 11.3 11.3 6.1 12 0z"/>
+          </svg>
+        </span>
+        <span class="logo-name">Terrie Joo</span>
+      </a>
+      <nav class="nav-util">
+        <a href="index.html#contact" class="nav-link">CONTACT</a>
+        <a href="resume.html" target="_blank" class="nav-link">RESUME</a>
+      </nav>
+    </div>
+    <div class="nav-divider"></div>
+    <div class="nav-tier2">
+      <nav class="nav-section-links">
+        <a href="index.html#work" class="nav-link">WORK</a>
+        <a href="fun.html" class="nav-link">FUN</a>
+        <a href="about.html" class="nav-link">ABOUT</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="case-hero">
+    <a href="index.html#work" class="back-link"><span class="arrow">←</span> BACK TO WORK</a>
+    <div class="case-eyebrow">CASE STUDY 01 // CIVIC GRANTS PLATFORM</div>
+    <h1 class="case-h1">Connecting people to the work that matters.</h1>
+    <p class="case-intro">A ground-up redesign of a national grants portal — helping applicants discover funding, track proposals, and submit without getting lost in bureaucracy.</p>
+
+    <div class="meta-row">
+      <div>
+        <div class="spec-label">ROLE:</div>
+        <div class="spec-value">Lead Product Designer</div>
+      </div>
+      <div>
+        <div class="spec-label">TIMELINE:</div>
+        <div class="spec-value">2024 · 6 months</div>
+      </div>
+      <div>
+        <div class="spec-label">PLATFORM:</div>
+        <div class="spec-value">Web · ServiceNow</div>
+      </div>
+      <div>
+        <div class="spec-label">TEAM:</div>
+        <div class="spec-value">2 designers · 5 engineers</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HERO IMAGE -->
+  <section class="hero-img-section">
+    <div class="hero-img-frame">
+      <div class="hero-chrome">
+        <span class="hero-chrome-dot" style="background:#e4928a"></span>
+        <span class="hero-chrome-dot" style="background:#e9cf8e"></span>
+        <span class="hero-chrome-dot" style="background:#9fcfa9"></span>
+        <div class="hero-chrome-url">grants-portal.gov / opportunities</div>
+        <span class="hero-chrome-tag">LAYER 03 [HOME]</span>
+      </div>
+      <img src="assets/work-1-servicenow.png" alt="Civic grants portal home page" style="width:100%;height:auto">
+    </div>
+    <div class="hero-img-caption">$screen.home — search-first entry point</div>
+  </section>
+
+  <!-- CHALLENGE -->
+  <section class="challenge-section">
+    <div class="eyebrow" style="margin-bottom:26px">[ 01 // THE CHALLENGE ]</div>
+    <div class="two-col-text">
+      <h2 class="section-h2">Bureaucracy had become the interface.</h2>
+      <div>
+        <p class="body-p">Applicants faced eleven disconnected tools to find an opportunity, understand eligibility, and submit a proposal. Status was opaque, language was internal, and nearly half of all started applications were abandoned before submission.</p>
+        <p class="body-p">The brief: collapse the maze into one trustworthy front door — without sacrificing the rigor the program required.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPROACH -->
+  <section class="approach-band">
+    <div class="approach-inner">
+      <div class="eyebrow" style="margin-bottom:46px">[ 02 // THE APPROACH ]</div>
+      <div class="approach-grid">
+        <div class="approach-card">
+          <div class="approach-num">01</div>
+          <h3 class="approach-h3">Unified the entry point</h3>
+          <p class="approach-p">One search-first home that surfaces opportunities, articles, and proposal status in a single glance — no more guessing where to start.</p>
+        </div>
+        <div class="approach-card">
+          <div class="approach-num">02</div>
+          <h3 class="approach-h3">Made progress legible</h3>
+          <p class="approach-p">A live proposal tracker turns an opaque, weeks-long review into a status people can actually follow and plan around.</p>
+        </div>
+        <div class="approach-card">
+          <div class="approach-num">03</div>
+          <h3 class="approach-h3">Built a system, not screens</h3>
+          <p class="approach-p">Tokenized, accessible components so every team across the program ships the same patterns at the same quality bar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREENS -->
+  <section class="screens-section">
+    <div class="eyebrow" style="margin-bottom:46px">[ 03 // SELECTED SCREENS ]</div>
+    <div class="screens-grid">
+      <div>
+        <div class="screen-frame">
+          <div class="screen-chrome">
+            <span class="screen-dot" style="background:#e4b7b0"></span>
+            <span class="screen-dot" style="background:#e9d6a8"></span>
+            <span class="screen-dot" style="background:#bcd9c2"></span>
+          </div>
+          <div class="screen-placeholder">
+            <span class="screen-placeholder-label">$opportunity_detail</span>
+          </div>
+        </div>
+        <div class="screen-caption">$screen.opportunity_detail — eligibility &amp; apply</div>
+      </div>
+      <div>
+        <div class="screen-frame">
+          <div class="screen-chrome">
+            <span class="screen-dot" style="background:#e4b7b0"></span>
+            <span class="screen-dot" style="background:#e9d6a8"></span>
+            <span class="screen-dot" style="background:#bcd9c2"></span>
+          </div>
+          <div class="screen-placeholder">
+            <span class="screen-placeholder-label">$proposal_tracker</span>
+          </div>
+        </div>
+        <div class="screen-caption">$screen.proposal_tracker — live status timeline</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote-band">
+    <div class="quote-inner">
+      <div class="quote-eyebrow">// FROM THE PROGRAM TEAM</div>
+      <blockquote class="quote-text">"Terrie turned a tangle of forms into something our applicants actually trust."</blockquote>
+      <div class="quote-attr">PROGRAM DIRECTOR · CIVIC GRANTS</div>
+    </div>
+  </section>
+
+  <!-- OUTCOME -->
+  <section class="outcome-section">
+    <div class="eyebrow" style="margin-bottom:46px">[ 04 // THE OUTCOME ]</div>
+    <div class="outcome-grid">
+      <div class="outcome-card">
+        <div class="outcome-stat">2.4×</div>
+        <div class="outcome-desc">faster from opportunity to submitted proposal</div>
+      </div>
+      <div class="outcome-card">
+        <div class="outcome-stat">41%</div>
+        <div class="outcome-desc">fewer support tickets in the first quarter</div>
+      </div>
+      <div class="outcome-card">
+        <div class="outcome-stat">AA</div>
+        <div class="outcome-desc">WCAG conformance across 60+ screens</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEXT -->
+  <section class="next-band">
+    <a href="index.html#work" class="next-link">
+      <div>
+        <div class="next-label">NEXT</div>
+        <div class="next-title">Back to all work</div>
+      </div>
+      <span class="next-arrow">→</span>
+    </a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <span class="footer-text">TERRIE JOO © 2026</span>
+    <span class="footer-text">DESIGNED &amp; BUILT — PRECISION AT EVERY LAYER</span>
+  </footer>
+
+</div>
+</body>
+</html>

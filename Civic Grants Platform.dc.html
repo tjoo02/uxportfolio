@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
+  body{background:#f5f3ea;color:#15242b;font-family:'Inter',sans-serif}
+  ::selection{background:#cdeadb;color:#0f3d2a}
+  a{color:inherit;text-decoration:none}
+  @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
+</style>
+</helmet>
+
+<div id="top" style="background:#f5f3ea;min-height:100vh;overflow-x:hidden">
+
+  <!-- NAV -->
+  <header style="max-width:1280px;margin:0 auto;padding:0 48px">
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:24px 0 18px">
+      <a href="Portfolio.dc.html#top" style="display:flex;align-items:center;gap:13px">
+        <span style="width:16px;height:16px;border-radius:50%;background:#178a5c"></span>
+        <span style="font-family:'Instrument Serif',serif;font-size:26px;letter-spacing:.01em;color:#15242b">Terrie Joo</span>
+      </a>
+      <div style="display:flex;align-items:center;gap:28px">
+        <a href="Portfolio.dc.html#contact" style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:#4c5b64;transition:color .15s" style-hover="color:#178a5c">CONTACT</a>
+        <a href="#" style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:#15242b;border-bottom:1px solid #178a5c;padding-bottom:3px;transition:color .15s" style-hover="color:#178a5c">RESUME</a>
+      </div>
+    </div>
+    <div style="border-top:1px solid rgba(21,36,43,.12)"></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:15px 0 0">
+      <div style="display:flex;gap:32px">
+        <a href="Portfolio.dc.html#work" style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:#15242b;transition:color .15s" style-hover="color:#178a5c">WORK</a>
+        <a href="Portfolio.dc.html#fun" style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:#15242b;transition:color .15s" style-hover="color:#178a5c">FUN</a>
+        <a href="Portfolio.dc.html#about" style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:#15242b;transition:color .15s" style-hover="color:#178a5c">ABOUT</a>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px">
+        <span style="width:8px;height:8px;border-radius:50%;background:{{ statusColor }};animation:pulse 2.4s ease-in-out infinite"></span>
+        <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;color:#4c5b64">{{ statusLabel }}</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section style="max-width:1280px;margin:0 auto;padding:60px 48px 64px">
+    <a href="Portfolio.dc.html#work" style="display:inline-flex;align-items:center;gap:8px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:#5f9d7c;margin-bottom:40px;transition:color .15s" style-hover="color:#178a5c"><span style="color:#178a5c">←</span> BACK TO WORK</a>
+    <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.22em;color:#5f9d7c;margin-bottom:26px">CASE STUDY 01 // CIVIC GRANTS PLATFORM</div>
+    <h1 style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:clamp(46px,6.6vw,88px);line-height:.95;letter-spacing:-.015em;color:#15242b;max-width:17ch">Connecting people to the work that matters.</h1>
+    <p style="font-family:'Inter',sans-serif;font-size:clamp(18px,2vw,22px);line-height:1.5;color:#4c5b64;max-width:620px;margin-top:30px">A ground-up redesign of a national grants portal — helping applicants discover funding, track proposals, and submit without getting lost in bureaucracy.</p>
+
+    <!-- meta -->
+    <div style="margin-top:54px;border-top:1px solid rgba(21,36,43,.1);padding-top:28px;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;max-width:920px">
+      <div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;color:#7faa90;margin-bottom:9px">ROLE:</div>
+        <div style="font-family:'Inter',sans-serif;font-weight:500;font-size:15px;color:#15242b">Lead Product Designer</div>
+      </div>
+      <div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;color:#7faa90;margin-bottom:9px">TIMELINE:</div>
+        <div style="font-family:'Inter',sans-serif;font-weight:500;font-size:15px;color:#15242b">2024 · 6 months</div>
+      </div>
+      <div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;color:#7faa90;margin-bottom:9px">PLATFORM:</div>
+        <div style="font-family:'Inter',sans-serif;font-weight:500;font-size:15px;color:#15242b">Web · ServiceNow</div>
+      </div>
+      <div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;color:#7faa90;margin-bottom:9px">TEAM:</div>
+        <div style="font-family:'Inter',sans-serif;font-weight:500;font-size:15px;color:#15242b">2 designers · 5 engineers</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HERO IMAGE -->
+  <section style="max-width:1280px;margin:0 auto;padding:0 48px 96px">
+    <div style="background:#fff;border:1px solid rgba(21,36,43,.12);border-radius:16px;box-shadow:0 40px 90px -42px rgba(124,92,196,.42);overflow:hidden">
+      <div style="height:40px;display:flex;align-items:center;gap:9px;padding:0 16px;background:#f3f1ea;border-bottom:1px solid rgba(21,36,43,.07)">
+        <span style="width:11px;height:11px;border-radius:50%;background:#e4928a"></span><span style="width:11px;height:11px;border-radius:50%;background:#e9cf8e"></span><span style="width:11px;height:11px;border-radius:50%;background:#9fcfa9"></span>
+        <div style="margin-left:10px;flex:1;max-width:320px;height:22px;border-radius:6px;background:#fff;border:1px solid rgba(21,36,43,.08);display:flex;align-items:center;padding:0 12px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#9aa39c">grants-portal.gov / opportunities</div>
+        <div style="margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;color:#9aa3b0">LAYER 03 [HOME]</div>
+      </div>
+      <img src="assets/work-1-servicenow.png" alt="Civic grants portal home page" style="display:block;width:100%;height:auto">
+    </div>
+    <div style="text-align:center;margin-top:20px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:#9aa39c">$screen.home — search-first entry point</div>
+  </section>
+
+  <!-- CHALLENGE -->
+  <section style="max-width:1280px;margin:0 auto;padding:0 48px 100px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.22em;color:#5f9d7c;margin-bottom:26px">[ 01 // THE CHALLENGE ]</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start">
+      <h2 style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:clamp(34px,4vw,52px);line-height:1.02;letter-spacing:-.01em;color:#15242b;max-width:15ch">Bureaucracy had become the interface.</h2>
+      <div>
+        <p style="font-family:'Inter',sans-serif;font-size:17.5px;line-height:1.6;color:#4c5b64;max-width:48ch">Applicants faced eleven disconnected tools to find an opportunity, understand eligibility, and submit a proposal. Status was opaque, language was internal, and nearly half of all started applications were abandoned before submission.</p>
+        <p style="font-family:'Inter',sans-serif;font-size:17.5px;line-height:1.6;color:#4c5b64;max-width:48ch;margin-top:18px">The brief: collapse the maze into one trustworthy front door — without sacrificing the rigor the program required.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPROACH -->
+  <section style="background:#efece1;border-top:1px solid rgba(21,36,43,.08);border-bottom:1px solid rgba(21,36,43,.08)">
+    <div style="max-width:1280px;margin:0 auto;padding:96px 48px">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.22em;color:#5f9d7c;margin-bottom:46px">[ 02 // THE APPROACH ]</div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:48px">
+        <div style="border-top:1px solid rgba(21,36,43,.16);padding-top:24px">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.1em;color:#178a5c;margin-bottom:18px">01</div>
+          <h3 style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:28px;line-height:1.05;color:#15242b;margin-bottom:14px">Unified the entry point</h3>
+          <p style="font-family:'Inter',sans-serif;font-size:15.5px;line-height:1.55;color:#4c5b64">One search-first home that surfaces opportunities, articles, and proposal status in a single glance — no more guessing where to start.</p>
+        </div>
+        <div style="border-top:1px solid rgba(21,36,43,.16);padding-top:24px">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.1em;color:#178a5c;margin-bottom:18px">02</div>
+          <h3 style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:28px;line-height:1.05;color:#15242b;margin-bottom:14px">Made progress legible</h3>
+          <p style="font-family:'Inter',sans-serif;font-size:15.5px;line-height:1.55;color:#4c5b64">A live proposal tracker turns an opaque, weeks-long review into a status people can actually follow and plan around.</p>
+        </div>
+        <div style="border-top:1px solid rgba(21,36,43,.16);padding-top:24px">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.1em;color:#178a5c;margin-bottom:18px">03</div>
+          <h3 style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:28px;line-height:1.05;color:#15242b;margin-bottom:14px">Built a system, not screens</h3>
+          <p style="font-family:'Inter',sans-serif;font-size:15.5px;line-height:1.55;color:#4c5b64">Tokenized, accessible components so every team across the program ships the same patterns at the same quality bar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DETAIL SCREENS -->
+  <section style="position:relative;overflow:hidden">
+    <sc-if value="{{ showGrid }}" hint-placeholder-val="{{ true }}">
+      <div style="position:absolute;inset:0;pointer-events:none">
+        <div style="position:absolute;top:0;bottom:0;left:33%;border-left:1px dashed rgba(95,157,124,.22)"></div>
+        <div style="position:absolute;top:0;bottom:0;left:66%;border-left:1px dashed rgba(95,157,124,.22)"></div>
+      </div>
+    </sc-if>
+    <div style="max-width:1280px;margin:0 auto;padding:100px 48px;position:relative">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.22em;color:#5f9d7c;margin-bottom:46px">[ 03 // SELECTED SCREENS ]</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:36px">
+        <div>
+          <div style="background:#fff;border:1px solid rgba(21,36,43,.12);border-radius:14px;box-shadow:0 30px 60px -38px rgba(124,92,196,.36);overflow:hidden">
+            <div style="height:34px;display:flex;align-items:center;gap:8px;padding:0 14px;background:#f3f1ea;border-bottom:1px solid rgba(21,36,43,.06)">
+              <span style="width:9px;height:9px;border-radius:50%;background:#e4b7b0"></span><span style="width:9px;height:9px;border-radius:50%;background:#e9d6a8"></span><span style="width:9px;height:9px;border-radius:50%;background:#bcd9c2"></span>
+            </div>
+            <div style="height:300px;background:repeating-linear-gradient(135deg,#ece8da 0 13px,#f4f1e7 13px 26px);display:flex;align-items:center;justify-content:center">
+              <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;color:#9aa39c;background:#f4f1e7;padding:8px 14px;border-radius:6px;border:1px solid rgba(21,36,43,.08)">drop screen → $opportunity_detail</span>
+            </div>
+          </div>
+          <div style="margin-top:16px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:#9aa39c">$screen.opportunity_detail — eligibility & apply</div>
+        </div>
+        <div>
+          <div style="background:#fff;border:1px solid rgba(21,36,43,.12);border-radius:14px;box-shadow:0 30px 60px -38px rgba(124,92,196,.36);overflow:hidden">
+            <div style="height:34px;display:flex;align-items:center;gap:8px;padding:0 14px;background:#f3f1ea;border-bottom:1px solid rgba(21,36,43,.06)">
+              <span style="width:9px;height:9px;border-radius:50%;background:#e4b7b0"></span><span style="width:9px;height:9px;border-radius:50%;background:#e9d6a8"></span><span style="width:9px;height:9px;border-radius:50%;background:#bcd9c2"></span>
+            </div>
+            <div style="height:300px;background:repeating-linear-gradient(135deg,#ece8da 0 13px,#f4f1e7 13px 26px);display:flex;align-items:center;justify-content:center">
+              <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;color:#9aa39c;background:#f4f1e7;padding:8px 14px;border-radius:6px;border:1px solid rgba(21,36,43,.08)">drop screen → $proposal_tracker</span>
+            </div>
+          </div>
+          <div style="margin-top:16px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:#9aa39c">$screen.proposal_tracker — live status timeline</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE BAND -->
+  <section style="background:#15242b">
+    <div style="max-width:1100px;margin:0 auto;padding:104px 48px;text-align:center">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.22em;color:#6fcf9c;margin-bottom:30px">// FROM THE PROGRAM TEAM</div>
+      <blockquote style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:clamp(28px,3.6vw,46px);line-height:1.18;letter-spacing:-.01em;color:#f6f4ec;max-width:20ch;margin:0 auto">"Terrie turned a tangle of forms into something our applicants actually trust."</blockquote>
+      <div style="margin-top:32px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:#a9b6ac">PROGRAM DIRECTOR · CIVIC GRANTS</div>
+    </div>
+  </section>
+
+  <!-- OUTCOME -->
+  <section style="max-width:1280px;margin:0 auto;padding:100px 48px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.22em;color:#5f9d7c;margin-bottom:46px">[ 04 // THE OUTCOME ]</div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:40px">
+      <div style="border-top:1px solid rgba(21,36,43,.14);padding-top:26px">
+        <div style="font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(52px,6vw,76px);line-height:.9;color:#178a5c">2.4×</div>
+        <div style="font-family:'Inter',sans-serif;font-size:16px;line-height:1.5;color:#4c5b64;margin-top:18px;max-width:24ch">faster from opportunity to submitted proposal</div>
+      </div>
+      <div style="border-top:1px solid rgba(21,36,43,.14);padding-top:26px">
+        <div style="font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(52px,6vw,76px);line-height:.9;color:#178a5c">41%</div>
+        <div style="font-family:'Inter',sans-serif;font-size:16px;line-height:1.5;color:#4c5b64;margin-top:18px;max-width:24ch">fewer support tickets in the first quarter</div>
+      </div>
+      <div style="border-top:1px solid rgba(21,36,43,.14);padding-top:26px">
+        <div style="font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(52px,6vw,76px);line-height:.9;color:#178a5c">AA</div>
+        <div style="font-family:'Inter',sans-serif;font-size:16px;line-height:1.5;color:#4c5b64;margin-top:18px;max-width:24ch">WCAG conformance across 60+ screens</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEXT -->
+  <section style="background:#efece1;border-top:1px solid rgba(21,36,43,.08)">
+    <a href="Portfolio.dc.html#work" style="display:flex;justify-content:space-between;align-items:center;max-width:1280px;margin:0 auto;padding:56px 48px;transition:color .15s" style-hover="color:#178a5c">
+      <div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.18em;color:#7faa90;margin-bottom:12px">NEXT</div>
+        <div style="font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(30px,4vw,48px);line-height:1;color:#15242b">Back to all work</div>
+      </div>
+      <span style="font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(34px,5vw,60px);color:#178a5c">→</span>
+    </a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="max-width:1280px;margin:0 auto;padding:30px 48px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;color:#9aa39c">TERRIE JOO © 2026</span>
+    <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;color:#9aa39c">DESIGNED &amp; BUILT — PRECISION AT EVERY LAYER</span>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:2600},&quot;statusOpen&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;},&quot;showGrid&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    const statusOpen = this.props.statusOpen ?? true;
+    const showGrid = this.props.showGrid ?? true;
+    return {
+      showGrid,
+      statusLabel: statusOpen ? 'AVAILABLE — Q3 2026' : 'BOOKED — JOIN WAITLIST',
+      statusColor: statusOpen ? '#178a5c' : '#b07a1f',
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume — Terrie Joo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { -webkit-font-smoothing: antialiased; }
+    body { background: #d8d4c6; color: #15242b; font-family: 'Inter', sans-serif; }
+    ::selection { background: #cdeadb; color: #0f3d2a; }
+    a { color: inherit; text-decoration: none; }
+
+    .page-wrap {
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .sheet {
+      width: 100%;
+      max-width: 840px;
+      background: #fbfaf4;
+      box-shadow: 0 40px 90px -50px rgba(21,36,43,.6);
+      padding: 60px 64px;
+    }
+
+    .sheet-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      border-bottom: 1.5px solid #15242b;
+      padding-bottom: 22px;
+    }
+
+    .resume-eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      letter-spacing: .22em;
+      color: #5f9d7c;
+      margin-bottom: 12px;
+    }
+
+    .resume-name {
+      font-family: 'Instrument Serif', serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 52px;
+      line-height: 1;
+      color: #15242b;
+    }
+
+    .resume-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      color: #4c5b64;
+      margin-top: 8px;
+    }
+
+    .resume-contact {
+      text-align: right;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      line-height: 1.7;
+      color: #4c5b64;
+    }
+
+    .resume-summary {
+      font-family: 'Inter', sans-serif;
+      font-size: 14.5px;
+      line-height: 1.6;
+      color: #4c5b64;
+      margin-top: 26px;
+    }
+
+    .section-heading {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      letter-spacing: .18em;
+      color: #178a5c;
+      border-bottom: 1px solid rgba(21,36,43,.15);
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+
+    .experience-section { margin-top: 34px; }
+
+    .role-block { margin-bottom: 22px; }
+    .role-block:last-child { margin-bottom: 0; }
+
+    .role-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .role-title {
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 16.5px;
+      color: #15242b;
+    }
+
+    .role-date {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: #7a857e;
+    }
+
+    .role-desc {
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      line-height: 1.55;
+      color: #4c5b64;
+      margin-top: 7px;
+      max-width: 62ch;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 34px;
+      margin-top: 34px;
+    }
+
+    .col-content {
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      line-height: 1.7;
+      color: #15242b;
+    }
+
+    @media print {
+      body { background: #fff; }
+      .sheet { box-shadow: none !important; margin: 0 !important; }
+    }
+  </style>
+</head>
+<body>
+<div class="page-wrap">
+  <div class="sheet">
+
+    <div class="sheet-header">
+      <div>
+        <div class="resume-eyebrow">[ RESUME // 2026 ]</div>
+        <h1 class="resume-name">Terrie Joo</h1>
+        <div class="resume-title">Senior Product Designer · Design Systems</div>
+      </div>
+      <div class="resume-contact">
+        <div>hello@terriejoo.design</div>
+        <div>Oakland, CA · Remote</div>
+        <div>linkedin · read.cv · dribbble</div>
+      </div>
+    </div>
+
+    <p class="resume-summary">Product designer bridging brand identity and functional complexity for enterprise-grade software — turning tangled systems into interfaces people trust. Nine years across civic tech, fintech, and enterprise SaaS; four design systems shipped.</p>
+
+    <div class="experience-section">
+      <div class="section-heading">EXPERIENCE</div>
+
+      <div class="role-block">
+        <div class="role-header">
+          <div class="role-title">Lead Product Designer — National Civic Platform</div>
+          <div class="role-date">2023 — Present</div>
+        </div>
+        <p class="role-desc">Led the design-system rebuild for a national civic platform, collapsing eleven inconsistent products into one accountable language. Shipped the grants portal, investigative case management, and knowledge base experiences end to end.</p>
+      </div>
+
+      <div class="role-block">
+        <div class="role-header">
+          <div class="role-title">Senior Product Designer — Fintech</div>
+          <div class="role-date">2020 — 2023</div>
+        </div>
+        <p class="role-desc">Owned the component library and token pipeline for a payments suite, cutting design-to-build handoff time in half and standardizing accessibility across web and native.</p>
+      </div>
+
+      <div class="role-block">
+        <div class="role-header">
+          <div class="role-title">Product Designer — Enterprise SaaS</div>
+          <div class="role-date">2017 — 2020</div>
+        </div>
+        <p class="role-desc">Designed data-dense dashboards and workflow tooling for large operations teams, balancing density with clarity at scale.</p>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <div class="section-heading">TOOLKIT</div>
+        <div class="col-content">Figma · Tokens Studio · React · Storybook · HTML/CSS</div>
+      </div>
+      <div>
+        <div class="section-heading">FOCUS</div>
+        <div class="col-content">Design systems · Civic tech · Accessibility · Component architecture</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>
