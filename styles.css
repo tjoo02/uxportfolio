@@ -1,7 +1,7 @@
 /* ===== RESET ===== */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { -webkit-font-smoothing: antialiased; scroll-behavior: smooth; }
-body { background: #f5f3ea; color: #15242b; font-family: 'Inter', sans-serif; }
+body { background: #ffffff; color: #15242b; font-family: 'Inter', sans-serif; }
 ::selection { background: #cdeadb; color: #0f3d2a; }
 a { color: inherit; text-decoration: none; }
 img { display: block; }
@@ -169,7 +169,7 @@ img { display: block; }
   align-items: center;
   gap: 7px;
   padding: 0 13px;
-  background: #f3f1ea;
+  background: #f5f6f5;
   border-bottom: 1px solid rgba(21,36,43,.07);
 }
 
