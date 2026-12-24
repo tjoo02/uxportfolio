@@ -71,9 +71,10 @@ img { display: block; }
 
 /* NAV LINK — shared */
 .nav-link {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 12px;
-  letter-spacing: .14em;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: .06em;
   color: #15242b;
   position: relative;
   padding-bottom: 4px;
@@ -118,6 +119,7 @@ img { display: block; }
 
 .footer-text {
   font-family: 'JetBrains Mono', monospace;
+  font-weight: 500;
   font-size: 11px;
   letter-spacing: .1em;
   color: #9aa39c;
@@ -125,6 +127,7 @@ img { display: block; }
 
 .footer-back {
   font-family: 'JetBrains Mono', monospace;
+  font-weight: 500;
   font-size: 11px;
   letter-spacing: .1em;
   color: #9aa39c;
@@ -141,6 +144,7 @@ img { display: block; }
 /* ===== EYEBROW LABEL ===== */
 .eyebrow {
   font-family: 'JetBrains Mono', monospace;
+  font-weight: 500;
   font-size: 12px;
   letter-spacing: .22em;
   color: #5f9d7c;
@@ -149,6 +153,7 @@ img { display: block; }
 /* ===== SPEC GRID LABEL ===== */
 .spec-label {
   font-family: 'JetBrains Mono', monospace;
+  font-weight: 500;
   font-size: 11px;
   letter-spacing: .16em;
   color: #7faa90;
@@ -190,7 +195,8 @@ img { display: block; }
   align-items: center;
   padding: 0 9px;
   font-family: 'JetBrains Mono', monospace;
-  font-size: 9px;
+  font-weight: 500;
+  font-size: 11px;
   color: #9aa39c;
   overflow: hidden;
   white-space: nowrap;
