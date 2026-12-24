@@ -153,10 +153,10 @@ img { display: block; }
 /* ===== SPEC GRID LABEL ===== */
 .spec-label {
   font-family: 'JetBrains Mono', monospace;
-  font-weight: 500;
-  font-size: 11px;
-  letter-spacing: .16em;
-  color: #7faa90;
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: .12em;
+  color: #178a5c;
   margin-bottom: 9px;
 }
 
