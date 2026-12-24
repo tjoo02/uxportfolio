@@ -143,19 +143,19 @@ img { display: block; }
 
 /* ===== EYEBROW LABEL ===== */
 .eyebrow {
-  font-family: 'JetBrains Mono', monospace;
-  font-weight: 500;
-  font-size: 12px;
-  letter-spacing: .22em;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: .08em;
   color: #5f9d7c;
 }
 
 /* ===== SPEC GRID LABEL ===== */
 .spec-label {
-  font-family: 'JetBrains Mono', monospace;
-  font-weight: 700;
-  font-size: 12px;
-  letter-spacing: .12em;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: .08em;
   color: #178a5c;
   margin-bottom: 9px;
 }
