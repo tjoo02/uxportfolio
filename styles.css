@@ -41,9 +41,10 @@ img { display: block; }
 }
 
 .logo-name {
-  font-family: 'Instrument Serif', serif;
-  font-size: 26px;
-  letter-spacing: .01em;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: -.01em;
   color: #15242b;
 }
 
