@@ -1,623 +1,168 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Terrie Joo — Product Designer</title>
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <style>
-    /* ===== HERO ===== */
-    .hero {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 72px 48px 96px;
-    }
-
-    .hero-eyebrow {
-      font-family: 'DM Sans', sans-serif;
-  font-weight: 600;
-      font-size: 13px;
-      letter-spacing: .08em;
-      color: #5f9d7c;
-      margin-bottom: 34px;
-    }
-
-    .hero-h1 {
-      font-family: 'Instrument Serif', serif;
-      font-style: italic;
-      font-weight: 400;
-      font-size: clamp(56px, 8.4vw, 112px);
-      line-height: .92;
-      letter-spacing: -.015em;
-      color: #15242b;
-      max-width: 14ch;
-    }
-
-    .hero-sub {
-      font-family: 'Inter', sans-serif;
-      font-size: clamp(18px, 2vw, 23px);
-      line-height: 1.45;
-      color: #4c5b64;
-      max-width: 600px;
-      margin-top: 30px;
-    }
-
-    /* ===== SPEC CARD (toggle) ===== */
-    .spec-card {
-      margin-top: 48px;
-      max-width: 580px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 24px;
-      border: 1px solid #cbe6d5;
-      background: #eef7f1;
-      border-radius: 14px;
-      padding: 22px 26px;
-    }
-
-    .spec-card-label {
-      font-family: 'JetBrains Mono', monospace;
-      font-weight: 700;
-      font-size: 13px;
-      letter-spacing: .1em;
-      color: #15242b;
-    }
-
-    .spec-card-sub {
-      font-family: 'Inter', sans-serif;
-      font-size: 13.5px;
-      color: #5b7a6c;
-      margin-top: 5px;
-    }
-
-    .spec-card-right {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      gap: 9px;
-    }
-
-    .perspective-label {
-      font-family: 'JetBrains Mono', monospace;
-  font-weight: 500;
-      font-size: 11px;
-      letter-spacing: .18em;
-      color: #5f9d7c;
-    }
-
-    .toggle-track {
-      position: relative;
-      display: inline-flex;
-      width: 96px;
-      height: 30px;
-      border-radius: 18px;
-      background: #dcefe3;
-      border: 1px solid #bfe1cd;
-      cursor: pointer;
-      user-select: none;
-    }
-
-    .toggle-knob {
-      position: absolute;
-      top: 2px;
-      left: 2px;
-      width: 46px;
-      height: 24px;
-      border-radius: 14px;
-      background: #178a5c;
-      transition: transform .22s cubic-bezier(.4,0,.2,1);
-    }
-
-    .toggle-knob.sys { transform: translateX(46px); }
-
-    .toggle-label {
-      position: relative;
-      z-index: 1;
-      flex: 1;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: 'JetBrains Mono', monospace;
-      font-weight: 700;
-      font-size: 11px;
-      letter-spacing: .06em;
-      transition: color .1s;
-    }
-
-    /* ===== SPEC ROWS ===== */
-    .spec-rows {
-      margin-top: 54px;
-      border-top: 1px solid rgba(21,36,43,.1);
-      padding-top: 26px;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-      max-width: 760px;
-    }
-
-    /* ===== SHOWCASE ===== */
-    .showcase {
-      background: #f4f5f4;
-      border-top: 1px solid rgba(21,36,43,.08);
-      border-bottom: 1px solid rgba(21,36,43,.08);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .showcase-inner {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 90px 48px 110px;
-      position: relative;
-    }
-
-    .showcase-eyebrow {
-      text-align: center;
-      font-family: 'DM Sans', sans-serif;
-  font-weight: 600;
-      font-size: 13px;
-      letter-spacing: .08em;
-      color: #5f9d7c;
-      margin-bottom: 8px;
-    }
-
-    .showcase-sub {
-      text-align: center;
-      font-family: 'Inter', sans-serif;
-      font-size: 14px;
-      color: #8a958f;
-      margin-bottom: 64px;
-    }
-
-    .work-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 26px;
-      max-width: 760px;
-      margin: 0 auto;
-    }
-
-    /* grid overlay */
-    .grid-overlay {
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      display: none;
-    }
-    .grid-overlay.visible { display: block; }
-    .grid-overlay-line {
-      position: absolute;
-      top: 0;
-      bottom: 0;
-      border-left: 1px dashed rgba(95,157,124,.28);
-    }
-
-    /* Work card */
-    .work-card {
-      display: block;
-      background: #fff;
-      border: 1px solid rgba(21,36,43,.14);
-      border-radius: 15px;
-      box-shadow: 0 26px 56px -34px rgba(124,92,196,.4);
-      transform: translateY(0) scale(1);
-      transition: transform .4s cubic-bezier(.2,.7,.2,1), box-shadow .4s ease;
-      overflow: hidden;
-      cursor: pointer;
-    }
-
-    .work-card:hover {
-      transform: translateY(-10px) scale(1.02);
-      box-shadow: 0 50px 100px -38px rgba(124,92,196,.6);
-    }
-
-    .work-card-img-wrap {
-      position: relative;
-    }
-
-    .work-card-img {
-      width: 100%;
-      height: 470px;
-      object-fit: cover;
-      object-position: top left;
-    }
-
-    .work-card-overlay {
-      position: absolute;
-      inset: 0;
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-end;
-      padding: 22px;
-      background: linear-gradient(to top, rgba(13,30,28,.92) 0%, rgba(13,30,28,.5) 42%, rgba(13,30,28,0) 72%);
-      opacity: 0;
-      transition: opacity .35s ease;
-    }
-
-    .work-card:hover .work-card-overlay { opacity: 1; }
-
-    .overlay-label {
-      font-family: 'JetBrains Mono', monospace;
-  font-weight: 500;
-      font-size: 11px;
-      letter-spacing: .18em;
-      color: #8fe0b6;
-      margin-bottom: 9px;
-    }
-
-    .overlay-caption {
-      font-family: 'Instrument Serif', serif;
-      font-style: italic;
-      font-size: 24px;
-      line-height: 1.06;
-      color: #ffffff;
-    }
-
-    .overlay-cta {
-      display: flex;
-      align-items: center;
-      gap: 7px;
-      margin-top: 14px;
-      font-family: 'JetBrains Mono', monospace;
-  font-weight: 500;
-      font-size: 11px;
-      letter-spacing: .16em;
-      color: #e9efe9;
-    }
-
-    .overlay-cta span { color: #8fe0b6; }
-
-    .showcase-meta {
-      text-align: center;
-      margin-top: 34px;
-      font-family: 'JetBrains Mono', monospace;
-  font-weight: 500;
-      font-size: 11px;
-      letter-spacing: .14em;
-      color: #9aa39c;
-    }
-
-    /* ===== ABOUT SECTION ===== */
-    .about-section {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 110px 48px;
-    }
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1.1fr 1fr;
-      gap: 64px;
-      align-items: start;
-    }
-
-    .about-h2 {
-      font-family: 'Instrument Serif', serif;
-      font-style: italic;
-      font-weight: 400;
-      font-size: clamp(38px, 4.4vw, 58px);
-      line-height: 1.0;
-      letter-spacing: -.01em;
-      color: #15242b;
-      max-width: 16ch;
-    }
-
-    .about-p {
-      font-family: 'Inter', sans-serif;
-      font-size: 17.5px;
-      line-height: 1.6;
-      color: #4c5b64;
-      max-width: 46ch;
-    }
-
-    .about-p + .about-p { margin-top: 18px; }
-    .about-h2 + .about-p { margin-top: 26px; }
-
-    .about-spec-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 30px 28px;
-      border-top: 1px solid rgba(21,36,43,.1);
-      padding-top: 30px;
-    }
-
-    .about-spec-value {
-      font-family: 'Inter', sans-serif;
-      font-size: 15px;
-      line-height: 1.5;
-      color: #15242b;
-    }
-
-    /* ===== CONTACT ===== */
-    .contact-section {
-      background: #f4f5f4;
-      border-top: 1px solid rgba(21,36,43,.08);
-    }
-
-    .contact-inner {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 104px 48px;
-    }
-
-    .contact-h2 {
-      font-family: 'Instrument Serif', serif;
-      font-style: italic;
-      font-weight: 400;
-      font-size: clamp(40px, 5.2vw, 72px);
-      line-height: .98;
-      letter-spacing: -.01em;
-      color: #15242b;
-      max-width: 18ch;
-    }
-
-    .contact-email {
-      display: inline-block;
-      margin-top: 34px;
-      font-family: 'Inter', sans-serif;
-      font-weight: 500;
-      font-size: clamp(22px, 3vw, 34px);
-      color: #178a5c;
-      border-bottom: 1px solid rgba(23,138,92,.4);
-      padding-bottom: 4px;
-      transition: border-color .2s;
-    }
-    .contact-email:hover { border-bottom-color: #178a5c; }
-
-    .social-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px 40px;
-      margin-top: 54px;
-      border-top: 1px solid rgba(21,36,43,.1);
-      padding-top: 30px;
-    }
-
-    .social-link {
-      font-family: 'JetBrains Mono', monospace;
-  font-weight: 500;
-      font-size: 13px;
-      letter-spacing: .08em;
-      color: #15242b;
-      transition: color .2s;
-    }
-    .social-link:hover { color: #178a5c; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terrie Joo — Product Designer</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#15242b;--ink2:#3c4a51;--green:#178a5c;--g1:#f7f8f7;--g2:#eceeed;--g3:#d9dcdb;--line:rgba(21,36,43,.14)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-font-smoothing:antialiased}
+body{background:#fff;color:var(--ink);font-family:'Archivo',sans-serif;font-weight:500;font-size:17px;line-height:1.55}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px}
+.disp{font-family:'Unbounded',sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.04}
+.eyebrow{font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--green)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
-<div id="top" style="background:#ffffff;min-height:100vh;overflow-x:clip">
+<style>
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.74);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:22px;letter-spacing:-.01em}
+.logo svg{width:18px;height:18px;fill:var(--green)}
+.nav ul{display:flex;gap:30px;list-style:none;padding:0}
+.nav a.l{font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding-bottom:4px;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav a.l:hover{color:var(--green);border-color:var(--green)}
+@media(max-width:640px){.nav ul{gap:16px}.nav a.l{font-size:12px}.logo{font-size:18px}.wrap{padding:0 22px}}
+</style>
+<header class="nav"><div class="wrap">
+<a class="logo" href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.7 6.1 5.9 11.3 12 12-6.1.7-11.3 5.9-12 12-.7-6.1-5.9-11.3-12-12C6.1 11.3 11.3 6.1 12 0z"/></svg>Terrie Joo</a>
+<nav><ul><li><a class="l" href="#work">Work</a></li><li><a class="l" href="#about">About</a></li><li><a class="l" href="#contact">Contact</a></li></ul></nav>
+</div></header>
 
-  <!-- NAV -->
-  <header class="site-header">
-    <div class="nav-tier1">
-      <a href="#top" class="logo-link">
-        <span class="logo-mark">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="#178a5c" aria-hidden="true">
-            <path d="M12 0c.7 6.1 5.9 11.3 12 12-6.1.7-11.3 5.9-12 12-.7-6.1-5.9-11.3-12-12C6.1 11.3 11.3 6.1 12 0z"/>
-          </svg>
-        </span>
-        <span class="logo-name">Terrie Joo</span>
-      </a>
-      <nav class="nav-util">
-        <a href="#contact" class="nav-link">CONTACT</a>
-        <a href="resume.html" target="_blank" class="nav-link">RESUME</a>
-      </nav>
-    </div>
-    <div class="nav-divider"></div>
-    <div class="nav-tier2">
-      <nav class="nav-section-links">
-        <a href="#work" class="nav-link">WORK</a>
-        <a href="fun.html" class="nav-link">FUN</a>
-        <a href="about.html" class="nav-link">ABOUT</a>
-      </nav>
-    </div>
-  </header>
-
-  <!-- HERO -->
-  <header class="hero">
-    <div class="hero-eyebrow">PORTFOLIO · PRODUCT DESIGN — SYSTEMS-MINDED</div>
-    <h1 class="hero-h1">Clarity at every layer.</h1>
-    <p class="hero-sub">I'm a product designer bridging brand identity and functional complexity for enterprise-grade software — turning tangled systems into interfaces people trust.</p>
-
-    <!-- PROD/SYS Toggle -->
-    <div class="spec-card">
-      <div>
-        <div class="spec-card-label">VIEW MODE</div>
-        <div class="spec-card-sub">Switch between polished product and system spec.</div>
-      </div>
-      <div class="spec-card-right">
-        <span class="perspective-label">PERSPECTIVE</span>
-        <div class="toggle-track" id="toggle" role="switch" aria-checked="true" tabindex="0">
-          <div class="toggle-knob sys" id="toggle-knob"></div>
-          <span class="toggle-label" id="label-prod">PROD</span>
-          <span class="toggle-label" id="label-sys">SYS</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- Spec rows -->
-    <div class="spec-rows">
-      <div>
-        <div class="spec-label">ROLE:</div>
-        <div class="spec-value">Product Designer</div>
-      </div>
-      <div>
-        <div class="spec-label">FOCUS:</div>
-        <div class="spec-value">B2B/SaaS · Design systems</div>
-      </div>
-      <div>
-        <div class="spec-label">BASED IN:</div>
-        <div class="spec-value">San Francisco, CA</div>
-      </div>
-      <div>
-        <div class="spec-label">CURRENTLY AT:</div>
-        <div class="spec-value">ServiceNow — Public Sector Digital Services Team</div>
-      </div>
-    </div>
-  </header>
-
-  <!-- SHOWCASE -->
-  <section id="work" style="scroll-margin-top:24px" class="showcase">
-    <div class="grid-overlay" id="grid-overlay">
-      <div class="grid-overlay-line" style="left:22%"></div>
-      <div class="grid-overlay-line" style="left:50%"></div>
-      <div class="grid-overlay-line" style="left:78%"></div>
-    </div>
-
-    <div class="showcase-inner">
-      <div class="showcase-eyebrow">SELECTED WORK · PERSPECTIVE ENGINE — ACTIVE VIEW</div>
-      <div class="showcase-sub">Three case studies — hover any screen to read the story behind it.</div>
-
-      <div class="work-grid">
-        <!-- Case 01 -->
-        <a href="civic-grants.html" class="work-card">
-          <div class="browser-chrome">
-            <span class="browser-dot" style="background:#e4928a"></span>
-            <span class="browser-dot" style="background:#e9cf8e"></span>
-            <span class="browser-dot" style="background:#9fcfa9"></span>
-            <div class="browser-url">grants-portal.gov</div>
-          </div>
-          <div class="work-card-img-wrap">
-            <img src="assets/work-1-servicenow.png" alt="Civic grants portal home page" class="work-card-img">
-            <div class="work-card-overlay">
-              <div class="overlay-label">CASE 01 · CIVIC GRANTS PLATFORM</div>
-              <div class="overlay-caption">Connecting people to the work that matters.</div>
-              <div class="overlay-cta">VIEW CASE STUDY <span>→</span></div>
-            </div>
-          </div>
-        </a>
-
-        <!-- Case 02 -->
-        <a href="#work" class="work-card">
-          <div class="browser-chrome">
-            <span class="browser-dot" style="background:#e4928a"></span>
-            <span class="browser-dot" style="background:#e9cf8e"></span>
-            <span class="browser-dot" style="background:#9fcfa9"></span>
-            <div class="browser-url">public-sector.workspace</div>
-          </div>
-          <div class="work-card-img-wrap">
-            <img src="assets/work-2-investigation.png" alt="Investigative case management workspace" class="work-card-img">
-            <div class="work-card-overlay">
-              <div class="overlay-label">CASE 02 · INVESTIGATIVE CASE MANAGEMENT</div>
-              <div class="overlay-caption">Every thread of a case, in one place.</div>
-              <div class="overlay-cta">VIEW CASE STUDY <span>→</span></div>
-            </div>
-          </div>
-        </a>
-
-        <!-- Case 03 -->
-        <a href="#work" class="work-card">
-          <div class="browser-chrome">
-            <span class="browser-dot" style="background:#e4928a"></span>
-            <span class="browser-dot" style="background:#e9cf8e"></span>
-            <span class="browser-dot" style="background:#9fcfa9"></span>
-            <div class="browser-url">knowledge.gov.uk</div>
-          </div>
-          <div class="work-card-img-wrap">
-            <img src="assets/work-3-knowledge.png" alt="Knowledge base landing page" class="work-card-img">
-            <div class="work-card-overlay">
-              <div class="overlay-label">CASE 03 · KNOWLEDGE BASE</div>
-              <div class="overlay-caption">Answers, surfaced before they're asked.</div>
-              <div class="overlay-cta">VIEW CASE STUDY <span>→</span></div>
-            </div>
-          </div>
-        </a>
-      </div>
-
-      <div class="showcase-meta">Full-stack redesign · 2025 · three civic engagements</div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about" style="scroll-margin-top:24px" class="about-section">
-    <div class="eyebrow" style="margin-bottom:26px">MORE ABOUT ME</div>
-    <div class="about-grid">
-      <div>
-        <h2 class="about-h2">Structure is a form of empathy.</h2>
-        <p class="about-p" style="margin-top:26px">I spend my time where brand and engineering meet — defining the variables, layouts, and component specs that let large teams move fast without losing coherence.</p>
-        <p class="about-p" style="margin-top:18px">Most recently I led the design-system rebuild for a national civic platform, collapsing eleven inconsistent products into one accountable language.</p>
-      </div>
-      <div class="about-spec-grid">
-        <div>
-          <div class="spec-label" style="margin-bottom:10px">APPROACH:</div>
-          <div class="about-spec-value">Systems-first, ship in layers, measure twice</div>
-        </div>
-        <div>
-          <div class="spec-label" style="margin-bottom:10px">TOOLKIT:</div>
-          <div class="about-spec-value">Figma · Tokens Studio · React · Storybook</div>
-        </div>
-        <div>
-          <div class="spec-label" style="margin-bottom:10px">INDUSTRIES:</div>
-          <div class="about-spec-value">Civic tech · Fintech · Enterprise SaaS</div>
-        </div>
-        <div>
-          <div class="spec-label" style="margin-bottom:10px">EXPERIENCE:</div>
-          <div class="about-spec-value">9 years · 4 systems shipped</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" style="scroll-margin-top:24px" class="contact-section">
-    <div class="contact-inner">
-      <div class="eyebrow" style="margin-bottom:26px">CONTACT</div>
-      <h2 class="contact-h2">Let's build something precise.</h2>
-      <a href="mailto:hello@terriejoo.design" class="contact-email">hello@terriejoo.design</a>
-      <div class="social-links">
-        <a href="#" class="social-link">→ LINKEDIN</a>
-        <a href="#" class="social-link">→ READ.CV</a>
-        <a href="#" class="social-link">→ DRIBBBLE</a>
-        <a href="#" class="social-link">→ GITHUB</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="site-footer">
-    <span class="footer-text">TERRIE JOO © 2026</span>
-    <span class="footer-text">DESIGNED &amp; BUILT — PRECISION AT EVERY LAYER</span>
-  </footer>
-
+<style>
+.hero{padding:72px 0 96px}
+.hero .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,76px);margin:18px 0 26px}
+.hero h1 em{font-style:normal;color:var(--green)}
+.hero p.sub{font-size:20px;font-weight:600;max-width:34ch;color:var(--ink2)}
+.btns{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+.btn{font-family:'Archivo',sans-serif;font-weight:700;font-size:15px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;padding:15px 24px;border-radius:999px;border:2px solid var(--ink);background:var(--ink);color:#fff;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn:hover{background:var(--green);border-color:var(--green)}
+.btn.alt{background:#fff;color:var(--ink)}
+.btn.alt:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.stage{position:relative;height:900px}
+.print{position:absolute;left:50%;top:0;width:min(560px,96%);margin-left:calc(min(560px,96%)/-2);background:#fff;border:2px solid var(--ink);border-radius:18px;padding:20px 20px 24px;cursor:pointer;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .3s;user-select:none;-webkit-user-select:none}
+.print .shot{height:360px;border-radius:10px;background:var(--g2);position:relative;overflow:hidden}
+.print .shot .in{position:absolute;left:0;top:0;width:66.667%;height:66.667%;transform:scale(1.5);transform-origin:0 0}
+.print .shot i{position:absolute;display:block;border-radius:6px;background:#fff}
+.print .tag{margin-top:18px;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--green)}
+.print .ttl{font-family:'Unbounded',sans-serif;font-weight:700;font-size:24px;line-height:1.2;margin-top:8px;letter-spacing:-.01em}
+.print .sum{font-weight:600;font-size:16px;line-height:1.45;color:var(--ink2);margin-top:10px}
+.print .go{display:inline-block;margin-top:12px;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--green);text-decoration:none;border-bottom:2px solid var(--green)}
+.print.p0{transform:translate(0,0) rotate(-2deg);z-index:3;box-shadow:0 26px 40px -26px rgba(21,36,43,.5)}
+.print.p1{transform:translate(18px,14px) rotate(3deg);z-index:2}
+.print.p2{transform:translate(-14px,28px) rotate(-6deg);z-index:1}
+.print.p0:hover{transform:translate(0,-6px) rotate(-1deg)}
+.ctrl{display:flex;align-items:center;gap:16px;position:absolute;left:0;right:0;bottom:0;justify-content:center}
+.count{font-weight:800;font-size:14px;letter-spacing:.08em}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:40px}.stage{height:780px}.print .shot{height:300px}}
+</style>
+<main id="top">
+<section class="hero"><div class="wrap">
+<div>
+<div class="eyebrow">Product designer · B2B &amp; SaaS</div>
+<h1 class="disp">Clarity at <em>every</em> layer.</h1>
+<p class="sub">I design complex enterprise software, and the design systems that keep it consistent.</p>
+<div class="btns"><a class="btn" href="#work">See the work</a><a class="btn alt" href="#contact">Say hello</a></div>
 </div>
+<div>
+<div class="stage" id="stage" aria-label="Stack of case study prints. Click the top print or press Shuffle to see the next one.">
+<div class="print" data-i="0"><div class="shot"><div class="in"><i style="left:14px;top:14px;width:42%;height:18px"></i><i style="left:14px;top:46px;width:70%;height:90px"></i><i style="right:14px;top:46px;width:20%;height:90px;background:#178a5c"></i><i style="left:14px;bottom:14px;width:90px;height:14px"></i><i style="left:112px;bottom:14px;width:60px;height:14px"></i></div></div><div class="tag">Case 01</div><div class="ttl">A grants platform for a public agency</div><p class="sum">Applicants were buried in forms and unclear next steps. I rebuilt the path from search to submission into one clear flow.</p><a class="go" href="#case-1">Read the case ↓</a></div>
+<div class="print" data-i="1"><div class="shot"><div class="in"><i style="left:14px;top:14px;width:26%;height:196px"></i><i style="left:50px;top:14px;right:14px;height:22px"></i><i style="left:50px;top:46px;right:14px;height:34px"></i><i style="left:50px;top:90px;right:14px;height:34px"></i><i style="left:50px;top:134px;width:50%;height:34px;background:#178a5c"></i></div></div><div class="tag">Case 02</div><div class="ttl">Case management for investigators</div><p class="sum">Investigators pieced cases together across disconnected tools. I designed one workspace that keeps every thread together.</p><a class="go" href="#case-2">Read the case ↓</a></div>
+<div class="print" data-i="2"><div class="shot"><div class="in"><i style="left:14px;top:14px;right:14px;height:30px"></i><i style="left:14px;top:56px;width:30%;height:70px"></i><i style="left:44%;top:56px;width:30%;height:70px"></i><i style="right:14px;top:56px;width:20%;height:70px;background:#178a5c"></i><i style="left:14px;bottom:14px;right:14px;height:50px"></i></div></div><div class="tag">Case 03</div><div class="ttl">A knowledge base people trust</div><p class="sum">Good answers existed but could not be found. I reworked structure and search so the right answer surfaces first.</p><a class="go" href="#case-3">Read the case ↓</a></div>
+<div class="ctrl"><button class="btn alt" id="shuffle" type="button">Shuffle ↗</button><span class="count" id="count" aria-live="polite">01 / 03</span></div>
+</div>
+</div>
+</div></section>
+</main>
+
+<style>
+.specs{border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);background:var(--g1)}
+.specs .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding-top:30px;padding-bottom:30px}
+.specs dt{font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--green);margin-bottom:6px}
+.specs dd{font-weight:700;font-size:18px}
+@media(max-width:700px){.specs .wrap{grid-template-columns:1fr}}
+</style>
+<section class="specs"><div class="wrap">
+<dl><dt>Role</dt><dd>Product Designer</dd></dl>
+<dl><dt>Focus</dt><dd>B2B/SaaS · Design systems</dd></dl>
+<dl><dt>Based in</dt><dd>San Francisco, CA</dd></dl>
+</div></section>
+
+<style>
+.work{padding:104px 0}
+.work h2,.about h2,.contact h2{font-size:clamp(30px,4.2vw,52px);margin:14px 0 18px}
+.note{font-weight:600;color:var(--ink2);max-width:60ch}
+.rows{margin-top:48px;border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:90px 1fr 1fr;gap:32px;padding:34px 0;border-bottom:2px solid var(--ink);align-items:start;transition:background .2s}
+.row:hover{background:var(--g1)}
+.row .n{font-family:'Unbounded',sans-serif;font-weight:800;font-size:22px;color:var(--green)}
+.row h3{font-family:'Unbounded',sans-serif;font-weight:700;font-size:22px;line-height:1.2;letter-spacing:-.01em;margin-bottom:10px}
+.row .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.row .tags span{font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;background:var(--g2);padding:6px 12px;border-radius:999px}
+.row p{font-weight:600;color:var(--ink2)}
+.row p b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin-bottom:4px;font-weight:800}
+@media(max-width:800px){.row{grid-template-columns:1fr;gap:12px}}
+</style>
+<section class="work" id="work"><div class="wrap">
+<div class="eyebrow">Selected work</div>
+<h2 class="disp">Three projects, told without the secrets.</h2>
+<p class="note">These case studies are anonymized, so no company names, client names or real screens. Full detail is available in conversation.</p>
+<div class="rows">
+<article class="row" id="case-1"><div class="n">001</div><div><h3>A grants platform for a public agency</h3><p>Applicants were buried in forms and unclear next steps. I rebuilt the path from search to submission around one clear flow.</p><div class="tags"><span>Product design</span><span>Systems</span></div></div><div><p><b>Before</b>Dense, fragmented, hard to trust.</p><br><p><b>After</b>One entry point, visible progress.</p></div></article>
+<article class="row" id="case-2"><div class="n">002</div><div><h3>Case management for investigators</h3><p>Investigators were assembling a case across disconnected tools. I designed a single workspace that keeps every thread in one place.</p><div class="tags"><span>Workflow</span><span>Research</span></div></div><div><p><b>Before</b>Scattered notes and records.</p><br><p><b>After</b>One timeline per case.</p></div></article>
+<article class="row" id="case-3"><div class="n">003</div><div><h3>A knowledge base people trust</h3><p>Answers existed but could not be found. I reworked structure and search so the right answer surfaces before it is asked for.</p><div class="tags"><span>Information design</span><span>Search</span></div></div><div><p><b>Before</b>Good content, poor discovery.</p><br><p><b>After</b>Answers where people look.</p></div></article>
+</div>
+</div></section>
+
+<style>
+.about{background:var(--g1);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:104px 0}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.about p{font-weight:600;font-size:19px;color:var(--ink2)}
+.about p+p{margin-top:18px}
+@media(max-width:800px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="about" id="about"><div class="wrap">
+<div><div class="eyebrow">About</div><h2 class="disp">Structure is a form of empathy.</h2></div>
+<div><p>I work where brand and engineering meet, defining the variables, layouts and component specs that let large teams move fast without losing coherence.</p><p>I care about the details people never notice, because that is where software starts to feel trustworthy.</p></div>
+</div></section>
+
+<style>
+.contact{padding:104px 0 80px;text-align:left}
+.mail{display:inline-block;font-family:'Unbounded',sans-serif;font-weight:800;font-size:clamp(20px,3.4vw,40px);letter-spacing:-.01em;text-decoration:none;border-bottom:4px solid var(--green);padding-bottom:6px;margin-top:10px;word-break:break-all;transition:color .2s}
+.mail:hover{color:var(--green)}
+footer{border-top:2px solid var(--ink);padding:26px 0;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+</style>
+<section class="contact" id="contact"><div class="wrap">
+<div class="eyebrow">Contact</div>
+<h2 class="disp">Let's build something precise.</h2>
+<a class="mail" href="mailto:hello@terriejoo.design">hello@terriejoo.design</a>
+</div></section>
+<footer><div class="wrap">Terrie Joo © 2026</div></footer>
 
 <script>
-  // PROD/SYS toggle
-  const toggle = document.getElementById('toggle');
-  const knob = document.getElementById('toggle-knob');
-  const labelProd = document.getElementById('label-prod');
-  const labelSys = document.getElementById('label-sys');
-  const gridOverlay = document.getElementById('grid-overlay');
-
-  let mode = 'sys';
-
-  function updateToggle() {
-    const isSys = mode === 'sys';
-    knob.className = 'toggle-knob' + (isSys ? ' sys' : '');
-    labelProd.style.color = isSys ? '#5f9d7c' : '#ffffff';
-    labelSys.style.color = isSys ? '#ffffff' : '#5f9d7c';
-    gridOverlay.classList.toggle('visible', isSys);
-    toggle.setAttribute('aria-checked', String(isSys));
+(function(){
+  var cards=[].slice.call(document.querySelectorAll('.print'));
+  var order=cards.map(function(_,i){return i});
+  var count=document.getElementById('count');
+  function render(){
+    cards.forEach(function(c){c.className='print'});
+    order.forEach(function(ci,pos){cards[ci].classList.add('p'+pos)});
+    count.textContent='0'+(order[0]+1)+' / 0'+cards.length;
   }
-
-  toggle.addEventListener('click', () => {
-    mode = mode === 'sys' ? 'prod' : 'sys';
-    updateToggle();
-  });
-
-  toggle.addEventListener('keydown', e => {
-    if (e.key === 'Enter' || e.key === ' ') {
-      e.preventDefault();
-      mode = mode === 'sys' ? 'prod' : 'sys';
-      updateToggle();
-    }
-  });
-
-  updateToggle();
+  function shuffle(){order.push(order.shift());render()}
+  document.getElementById('shuffle').addEventListener('click',shuffle);
+  document.querySelectorAll('.print .go').forEach(function(a){a.addEventListener('click',function(e){e.stopPropagation()})});
+  cards.forEach(function(c){c.addEventListener('click',function(){if(c.classList.contains('p0'))shuffle()})});
+  render();
+})();
 </script>
 </body>
 </html>
