@@ -26,6 +26,8 @@ a{color:inherit}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:22px;letter-spacing:-.01em}
 .logo svg{width:18px;height:18px;fill:var(--green)}
+.logo:hover svg{animation:spin .7s cubic-bezier(.45,.05,.2,1)}
+@keyframes spin{to{transform:rotate(360deg)}}
 .nav ul{display:flex;gap:30px;list-style:none;padding:0}
 .nav a.l{font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding-bottom:4px;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
 .nav a.l:hover{color:var(--green);border-color:var(--green)}
