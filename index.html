@@ -50,8 +50,8 @@ a{color:inherit}
 .btn.alt{background:#fff;color:var(--ink)}
 .btn.alt:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
 .stage{position:relative;height:900px}
-.print{position:absolute;left:50%;top:0;width:min(560px,96%);margin-left:calc(min(560px,96%)/-2);background:#fff;border:2px solid var(--ink);border-radius:18px;padding:20px 20px 24px;cursor:pointer;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .3s;user-select:none;-webkit-user-select:none}
-.print .shot{height:360px;border-radius:10px;background:var(--g2);position:relative;overflow:hidden}
+.print{position:absolute;left:50%;top:0;width:min(560px,96%);margin-left:calc(min(560px,96%)/-2);background:#eff1f0;border:2px solid var(--ink);border-radius:18px;padding:20px 20px 24px;cursor:pointer;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .3s;user-select:none;-webkit-user-select:none}
+.print .shot{aspect-ratio:16/10;border-radius:10px;background:var(--g2);position:relative;overflow:hidden}
 .print .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .print .shot .in{position:absolute;left:0;top:0;width:66.667%;height:66.667%;transform:scale(1.5);transform-origin:0 0}
 .print .shot i{position:absolute;display:block;border-radius:6px;background:#fff}
@@ -65,8 +65,8 @@ a{color:inherit}
 .print.p0:hover{transform:translate(0,-6px) rotate(-1deg)}
 .ctrl{display:flex;align-items:center;gap:16px;position:absolute;left:0;right:0;bottom:0;justify-content:center}
 .count{font-weight:800;font-size:14px;letter-spacing:.08em}
-@media(min-width:901px){.stage{height:690px}.print{width:min(430px,96%);margin-left:calc(min(430px,96%)/-2);padding:16px 16px 20px}.print .shot{height:270px}.print .ttl{font-size:20px}.print .sum{font-size:15px}}
-@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:40px}.stage{height:780px}.print .shot{height:300px}}
+@media(min-width:901px){.stage{height:610px}.print{width:min(430px,96%);margin-left:calc(min(430px,96%)/-2);padding:16px 16px 20px}.print .shot{height:auto}.print .ttl{font-size:20px}.print .sum{font-size:15px}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:40px}.stage{height:600px}.print .shot{height:auto}}
 </style>
 <main id="top">
 <section class="hero"><div class="wrap">
@@ -78,9 +78,9 @@ a{color:inherit}
 </div>
 <div>
 <div class="stage" id="stage" aria-label="Stack of case study prints. Click the top print or press Shuffle to see the next one.">
-<div class="print" data-i="0"><div class="shot"><img src="assets/work-1-servicenow.png" alt="Grants portal home page with search and proposal tracking" style="object-position:0% 0%"></div><div class="tag">Case 01</div><div class="ttl">A grants platform for a public agency</div><p class="sum">Applicants were buried in forms and unclear next steps. I rebuilt the path from search to submission into one clear flow.</p><a class="go" href="#case-1">Read the case ↓</a></div>
-<div class="print" data-i="1"><div class="shot"><img src="assets/work-2-investigation.png" alt="Investigator case record overview with timeline, map and tasks" style="object-position:50% 0%"></div><div class="tag">Case 02</div><div class="ttl">Case management for investigators</div><p class="sum">Investigators pieced cases together across disconnected tools. I designed one workspace that keeps every thread together.</p><a class="go" href="#case-2">Read the case ↓</a></div>
-<div class="print" data-i="2"><div class="shot"><img src="assets/work-3-knowledge.png" alt="Knowledge portal with searchable articles" style="object-position:50% 30%"></div><div class="tag">Case 03</div><div class="ttl">A knowledge base people trust</div><p class="sum">Good answers existed but could not be found. I reworked structure and search so the right answer surfaces first.</p><a class="go" href="#case-3">Read the case ↓</a></div>
+<div class="print" data-i="0"><div class="shot"><img src="assets/work-2-investigation.png" alt="Investigator case record overview with timeline, map and tasks" style="object-position:50% 0%"></div><div class="tag">Case 01</div><div class="ttl">Case management for investigators</div><p class="sum">Investigators pieced cases together across disconnected tools. I designed one workspace that keeps every thread together.</p><a class="go" href="#case-1">Read the case ↓</a></div>
+<div class="print" data-i="1"><div class="shot"><img src="assets/work-1-servicenow.png" alt="Grants portal home page with search and proposal tracking" style="object-position:0% 0%"></div><div class="tag">Case 02</div><div class="ttl">A grants platform for a public agency</div><p class="sum">Applicants were buried in forms and unclear next steps. I rebuilt the path from search to submission into one clear flow.</p><a class="go" href="#case-2">Read the case ↓</a></div>
+<div class="print" data-i="2"><div class="shot"><img src="assets/work-3-knowledge.png" alt="Knowledge portal with searchable articles" style="object-position:0% 0%"></div><div class="tag">Case 03</div><div class="ttl">A knowledge base people trust</div><p class="sum">Good answers existed but could not be found. I reworked structure and search so the right answer surfaces first.</p><a class="go" href="#case-3">Read the case ↓</a></div>
 <div class="ctrl"><button class="btn alt" id="shuffle" type="button">Shuffle ↗</button><span class="count" id="count" aria-live="polite">01 / 03</span></div>
 </div>
 </div>
@@ -120,8 +120,8 @@ a{color:inherit}
 <h2 class="disp">Three projects, told without the secrets.</h2>
 <p class="note">These case studies are anonymized, so no company names, client names or real screens. Full detail is available in conversation.</p>
 <div class="rows">
-<article class="row" id="case-1"><div class="n">001</div><div><h3>A grants platform for a public agency</h3><p>Applicants were buried in forms and unclear next steps. I rebuilt the path from search to submission around one clear flow.</p><div class="tags"><span>Product design</span><span>Systems</span></div></div><div><p><b>Before</b>Dense, fragmented, hard to trust.</p><br><p><b>After</b>One entry point, visible progress.</p></div></article>
-<article class="row" id="case-2"><div class="n">002</div><div><h3>Case management for investigators</h3><p>Investigators were assembling a case across disconnected tools. I designed a single workspace that keeps every thread in one place.</p><div class="tags"><span>Workflow</span><span>Research</span></div></div><div><p><b>Before</b>Scattered notes and records.</p><br><p><b>After</b>One timeline per case.</p></div></article>
+<article class="row" id="case-1"><div class="n">001</div><div><h3>Case management for investigators</h3><p>Investigators were assembling a case across disconnected tools. I designed a single workspace that keeps every thread in one place.</p><div class="tags"><span>Workflow</span><span>Research</span></div></div><div><p><b>Before</b>Scattered notes and records.</p><br><p><b>After</b>One timeline per case.</p></div></article>
+<article class="row" id="case-2"><div class="n">002</div><div><h3>A grants platform for a public agency</h3><p>Applicants were buried in forms and unclear next steps. I rebuilt the path from search to submission around one clear flow.</p><div class="tags"><span>Product design</span><span>Systems</span></div></div><div><p><b>Before</b>Dense, fragmented, hard to trust.</p><br><p><b>After</b>One entry point, visible progress.</p></div></article>
 <article class="row" id="case-3"><div class="n">003</div><div><h3>A knowledge base people trust</h3><p>Answers existed but could not be found. I reworked structure and search so the right answer surfaces before it is asked for.</p><div class="tags"><span>Information design</span><span>Search</span></div></div><div><p><b>Before</b>Good content, poor discovery.</p><br><p><b>After</b>Answers where people look.</p></div></article>
 </div>
 </div></section>
